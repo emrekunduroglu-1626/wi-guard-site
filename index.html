@@ -200,6 +200,13 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
 .mission-text .mission-first{font-size:1.5rem;line-height:1.4;color:var(--ink)}
 .mission-text .mission-quote{border-left:3px solid var(--cu);padding:6px 0 6px 20px;color:var(--ink);font-style:italic}
 @media(max-width:860px){.mission-head{position:static}}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:1000px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid-4{grid-template-columns:1fr}}
+.flow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-top:34px}
+.flow span{border:1px solid var(--cu);color:var(--cu-light);padding:9px 18px;border-radius:999px;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+.flow i{color:var(--cu);font-style:normal;font-size:1.3rem}
+.dock-text{margin:38px auto 0;max-width:860px}
 </style>
 </head>
 <body>
@@ -331,11 +338,16 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
       <div class="eyebrow">How Wi-Guard works</div>
       <h2>A Faraday shield for everyday life,<br><span class="cu">that keeps you online.</span></h2>
     </div>
-    <div class="grid-3" style="margin-top:46px">
-      <div class="card reveal"><div class="num">1</div><h3>Shield the space</h3><p class="muted">Walls and ceilings are lined with conductive shielding fabric; windows get transparent RF-blocking film. Wireless signals stay outside.</p></div>
-      <div class="card reveal"><div class="num">2</div><h3>Catch the signal outside</h3><p class="muted">Antennas and receivers sit outside the protected zone, under full control.</p></div>
-      <div class="card reveal"><div class="num">3</div><h3>Bring it in by cable</h3><p class="muted">Our patented approach carries phone, internet, navigation and music inside through a sealed, signal-proof cable infrastructure.</p></div>
+    <div class="flow reveal" aria-label="Antenna, Signal Proof Cable, Wi-Guard Dock Station">
+      <span>Antenna</span><i>&rarr;</i><span>Signal Proof Cable</span><i>&rarr;</i><span>Wi-Guard Dock Station</span>
     </div>
+    <div class="grid-4" style="margin-top:36px">
+      <div class="card reveal"><div class="num">1</div><h3>Shield the space</h3><p class="muted">Walls and ceilings are lined with conductive shielding fabric; windows get transparent RF-blocking film. Wireless signals stay outside.</p></div>
+      <div class="card reveal"><div class="num">2</div><h3>Antenna: catch the signal outside</h3><p class="muted">Antennas and receivers sit outside the protected zone, in the signal area, under full control.</p></div>
+      <div class="card reveal"><div class="num">3</div><h3>Signal Proof Cable: carry it in</h3><p class="muted">Our patented approach carries the signals from the antennas into the protected zone through a sealed Signal Proof Cable.</p></div>
+      <div class="card reveal"><div class="num">4</div><h3>Wi-Guard Dock Station: use it inside</h3><p class="muted">Dock Stations deliver the signals into the isolated space, where your devices connect without any wireless signal.</p></div>
+    </div>
+    <p class="lead center reveal dock-text">Signals from the signal area are carried through the Signal Proof Cable and delivered into the isolated space by Wi-Guard Dock Stations. This way, inside the space isolated from wireless signals and EMF, people can use the internet, music, navigation, radio and GSM calls, free from wireless signals and electromagnetic fields.</p>
     <p class="center small muted" style="margin-top:30px">Wi-Guard is a living-space solution, not a medical device. We make no health claims.</p>
     <div class="cta-row" style="justify-content:center"><a class="btn btn-cu" href="#donate">Donate Now</a></div>
   </div>
@@ -517,7 +529,7 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
       <details><summary>Is my donation tax-deductible?</summary><p>Not yet. Signal Free Zone Foundation is being formed in the United States and will apply for 501(c)(3) status. We will announce clearly if and when donations become deductible.</p></details>
       <details><summary>Are wireless signals harmful?</summary><p>Science hasn't had its final word. IARC classified radio-frequency fields as possibly carcinogenic (Group 2B) in 2011 and called for more research. We offer a choice to people who want to be cautious; we don't sell fear.</p></details>
       <details><summary>Is Wi-Guard a medical device?</summary><p>No. It is a living-space solution. We do not claim to prevent or treat any disease.</p></details>
-      <details><summary>Will emergency calls and navigation work in a Wi-Guard car?</summary><p>Wi-Guard receives the signal outside the protected zone and carries the connection inside by cable. Phase 1 will verify calls, navigation and internet independently, on camera.</p></details>
+      <details><summary>Will emergency calls and navigation work in a Wi-Guard car?</summary><p>Antennas receive the signal outside the protected zone, the Signal Proof Cable carries it inside, and Wi-Guard Dock Stations deliver it into the isolated space. Phase 1 will verify calls, navigation and internet independently, on camera.</p></details>
       <details><summary>Who owns the patent?</summary><p>The existing patent belongs to Emre Kunduroğlu and is registered in Türkiye. New international filings funded by donations will be owned by the foundation. Nonprofit public spaces such as schools, kindergartens, care homes and hospitals will be able to use the technology free of charge.</p></details>
       <details><summary>Where does the money go?</summary><p>Only to a US nonprofit account, never to a personal account. About 12% of each gift covers GoFundMe processing (~3.2%) and our US fiscal sponsor (9%); the rest funds the 24-month program line by line, as shown in the budget. You will see monthly spending reports, an independent audit after every phase and the foundation's annual IRS Form 990.</p></details>
       <details><summary>What if you don't reach $1,500,000?</summary><p>Funds go to the simulation and the exhibition first. If we fall short, we deliver the phases in order, scaled down, and report every change.</p></details>
