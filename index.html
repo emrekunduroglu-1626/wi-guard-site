@@ -195,6 +195,11 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
 @media(max-width:700px){.mobile-cta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}.mobile-cta .btn{width:100%;justify-content:center}body{padding-bottom:80px}}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
 .reveal.in{opacity:1;transform:none}
+.mission-head{position:sticky;top:110px}
+.mission-text .lead{max-width:none;margin-bottom:18px}
+.mission-text .mission-first{font-size:1.5rem;line-height:1.4;color:var(--ink)}
+.mission-text .mission-quote{border-left:3px solid var(--cu);padding:6px 0 6px 20px;color:var(--ink);font-style:italic}
+@media(max-width:860px){.mission-head{position:static}}
 </style>
 </head>
 <body>
@@ -255,14 +260,17 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
 </div>
 
 <section id="mission" class="ivory">
-  <div class="wrap grid-2" style="align-items:center">
-    <div class="reveal">
+  <div class="wrap grid-2" style="align-items:start">
+    <div class="reveal mission-head">
       <div class="eyebrow">Our mission</div>
       <h2>A right to choose your own signal.</h2>
     </div>
-    <div class="reveal">
-      <p class="lead">We are not against wireless technology. Wi-Fi, 5G, Bluetooth and satellite internet make modern life possible.</p>
-      <p class="lead">We simply believe everyone should be able to choose a signal-free space (their bedroom, their child's room, their car) without losing their connection to the world.</p>
+    <div class="reveal mission-text">
+      <p class="lead mission-first">Our goal is to give people a new choice: the <b>Signal Free Zone (SFZ)</b>.</p>
+      <p class="lead">With SFZ, anyone can choose to stay away from wireless signals and EMF exposure, without giving up their internet connection. This applies to personal spaces such as homes, offices and cars; sensitive public spaces such as nurseries, schools, hospitals and care homes; and hotel rooms, Airbnb stays and rental cars.</p>
+      <p class="lead mission-quote">Just as the automotive industry offers safety and comfort features like ABS, ESP and LKA as options, SFZ should be offered as an option too. Those who want it can choose it; those who don't can carry on as before.</p>
+      <p class="lead">People may not be able to control wireless signals in cafés, restaurants or shopping malls. But they should have a say in their own homes, offices and cars, and be able to choose SFZ-enabled hotel rooms, Airbnb stays, rental cars, nurseries, schools and hospitals.</p>
+      <p class="lead">SFZ does not stand against technological progress. On the contrary, it is a complementary option to the advancing technologies of the telecommunications and electric vehicle industries.</p>
       <p class="small muted" style="margin-top:22px">Signal Free Zone Foundation is a US nonprofit in formation.</p>
       <div class="cta-row"><a class="btn btn-cu" href="#donate">Donate Now</a></div>
     </div>
