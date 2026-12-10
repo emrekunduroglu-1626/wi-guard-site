@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wi-Guard | Connected. Without wireless signals and EMF. | $1.5M Founding Campaign</title>
+<title>Wi-Guard | Stay Connected. Without Wireless Signals or Electromagnetic Fields. | $1.5M Founding Campaign</title>
 <meta name="description" content="Wi-Guard creates signal-free bedrooms, cars and hotel rooms where your phone and internet keep working over signal-proof cable. TÜBİTAK First Prize 2020, patented in Türkiye 2023. Help fund the $1,500,000, 24-month public test program.">
-<meta property="og:title" content="Wi-Guard: Connected. Without wireless signals and EMF.">
+<meta property="og:title" content="Wi-Guard: Stay Connected. Without Wireless Signals or Electromagnetic Fields.">
 <meta property="og:description" content="Help build and independently test the first signal-free, fully connected car and room. $1,500,000 founding campaign.">
 <meta property="og:image" content="https://wi-guard.org/assets/img/og.jpg?v=3">
 <meta property="og:url" content="https://wi-guard.org/">
@@ -235,7 +235,7 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
   <div class="wrap grid">
     <div>
       <div class="eyebrow">Award-winning · Patented in Türkiye · Built in the open</div>
-      <h1 style="margin-top:20px">Connected.<br><span class="cu">Without wireless signals and EMF.</span></h1>
+      <h1 style="margin-top:20px">Stay Connected.<br><span class="cu" style="font-size:.7em;display:inline-block;line-height:1.1">Without Wireless Signals or Electromagnetic Fields.</span></h1>
       <p class="lead">Wi-Guard creates signal-free bedrooms, cars and hotel rooms where your phone and internet keep working over signal-proof cable. Help us build it, test it and prove it in public.</p>
       <div class="goal">
         <div class="row"><span class="big">$1,500,000</span><span class="muted">24-month program</span></div>
@@ -556,7 +556,7 @@ footer .legal{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
     <div class="grid">
       <div>
         <img src="assets/img/logo-horizontal-dark.png?v=2" alt="Wi-Guard">
-        <p>Signal Free Zone Foundation (in formation)<br>Connected. Without wireless signals and EMF.</p>
+        <p>Signal Free Zone Foundation (in formation)<br>Stay Connected. Without Wireless Signals or Electromagnetic Fields.</p>
       </div>
       <div>
         <p><b style="color:var(--ivory)">Contact</b></p>
@@ -581,7 +581,7 @@ btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remo
 document.getElementById('pledge').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
 const body=`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nCountry: ${f.get('country')}\nPledge: $${amount}\nThank-you gift: ${f.get('gift')}\n\nPlease send me my donation link when donations open.`;
 location.href=`mailto:donate@wi-guard.org?subject=${encodeURIComponent('Founding Supporter pledge: $'+amount)}&body=${encodeURIComponent(body)}`;});
-document.getElementById('share').addEventListener('click',e=>{e.preventDefault();const d={title:'Wi-Guard: Connected. Without wireless signals and EMF.',url:location.origin+location.pathname};
+document.getElementById('share').addEventListener('click',e=>{e.preventDefault();const d={title:'Wi-Guard: Stay Connected. Without Wireless Signals or Electromagnetic Fields.',url:location.origin+location.pathname};
 if(navigator.share){navigator.share(d)}else{navigator.clipboard.writeText(d.url);e.target.textContent='Link copied!'}});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
